@@ -17,72 +17,47 @@
 <header class="gate">
 <div class="layer sky"><picture><source media="(min-aspect-ratio:1/1)" srcset="img/night.webp"><img src="img/sky.webp" width="1024" height="1536" alt=""></picture></div>
 <div class="layer far"><img src="img/far.webp" width="1536" height="862" alt=""></div>
-<div class="fog a"></div>
 <div class="layer near"><img src="img/near.webp" width="1536" height="911" alt=""></div>
 <div class="layer ground"><img src="img/ground.webp" width="1024" height="605" alt=""></div>
-<div class="fog b"></div>
-<canvas class="field" aria-hidden="true"></canvas>
+<canvas aria-hidden="true"></canvas>
 <div class="title"><h1><img src="img/logo.webp" width="760" height="560" alt="Bone Legion"></h1><p class="call"><span>The living burned you.</span> <span>The dead will follow you.</span></p><p class="soon">A dark fantasy RPG for Android. Coming soon to Google Play.</p></div>
-<button class="raise" type="button"><img src="img/circle.webp" width="512" height="506" alt=""><span class="ask">Touch the ground</span><span class="tally" aria-live="polite" hidden>Your legion: <b>0</b></span></button>
+<button class="raise" type="button"><img src="img/circle.webp" width="512" height="506" alt=""><span class="ask" data-full="Your legion is complete">Touch the ground</span><span class="tally" aria-live="polite" hidden>Your legion: <b>0</b></span></button>
 </header>
 
 <main>
-<section class="tomb pin" style="--long:4">
-<div class="stage">
-<img class="scene" src="img/tomb_1.webp" width="1440" height="894" alt="A stone sarcophagus with its lid pushed aside, in a moonlit crypt." loading="lazy"><img class="scene" src="img/tomb_2.webp" width="1440" height="894" alt="" loading="lazy"><img class="scene" src="img/tomb_3.webp" width="1440" height="894" alt="" loading="lazy">
-<div class="candle"></div>
-<div class="lines"><p>You wake on cold stone. The air smells of old ash.</p><p>You remember nothing but your own name.</p><p class="voice">“Rise. Three hundred years ago the living burned you at the stake. Break the five seals, and the dead will rest.”</p></div>
-</div>
+<section class="tomb wrap">
+<img src="img/tomb.webp" width="960" height="596" alt="A stone sarcophagus with its lid pushed aside, in a moonlit crypt." loading="lazy">
+<div><p>You wake on cold stone. The air smells of old ash.</p><p>You remember nothing but your own name.</p><p class="voice">“Rise. Three hundred years ago the living burned you at the stake. Break the five seals, and the dead will rest.”</p></div>
 </section>
 
 <section class="battle">
 <div class="ahead"><img src="img/legion.webp" width="1536" height="1024" alt="The necromancer leads skeletons, bone hounds and wraiths across a ploughed field towards a village." loading="lazy"><h2 class="wrap">They fight on their own. You decide who gets up again.</h2></div>
-<div class="wrap">
-<div class="films">
+<div class="films wrap">
 <figure><video src="film/army.mp4" poster="film/army.webp" width="640" height="800" muted loop playsinline preload="none" aria-label="Skeletons, ghouls and banshees are raised one after another and run at a crowd of villagers."></video><figcaption><h3>From one skeleton to an army</h3><p>Everyone who falls leaves bones behind, and bones pay for the next servant.</p></figcaption></figure>
 <figure><video src="film/merge.mp4" poster="film/merge.webp" width="640" height="800" muted loop playsinline preload="none" aria-label="Three skeletons merge into a bigger one, and three big ones into a giant that scatters a crowd."></video><figcaption><h3>Three become one</h3><p>Merge three servants into a great one. Merge three great ones into a giant.</p></figcaption></figure>
-</div></div></section>
-
-<section class="city pin" style="--long:3.6">
-<div class="stage">
-<div class="night"><picture><source media="(min-aspect-ratio:1/1)" srcset="img/night.webp"><img src="img/sky.webp" width="1024" height="1536" alt="" loading="lazy"></picture></div>
-<div class="hill"><img src="img/city/terrain.webp" width="1028" height="1394" alt="" loading="lazy"></div>
-<div class="wrap says"><h2>Your city starts as rubble</h2><p>Bring gravestone back from the battles and raise it again, stone by stone.</p></div>
-<ul class="plots"><li class="tower"><img src="img/city/tower_0.webp" alt="" loading="lazy"><img src="img/city/tower_1.webp" alt="" loading="lazy"><img src="img/city/tower_2.webp" alt="" loading="lazy"><img src="img/city/tower_3.webp" alt="" loading="lazy"><span>Tower</span></li><li class="crypt"><img src="img/city/crypt_0.webp" alt="" loading="lazy"><img src="img/city/crypt_1.webp" alt="" loading="lazy"><img src="img/city/crypt_2.webp" alt="" loading="lazy"><img src="img/city/crypt_3.webp" alt="" loading="lazy"><span>Crypt</span></li><li class="forge"><img src="img/city/forge_0.webp" alt="" loading="lazy"><img src="img/city/forge_1.webp" alt="" loading="lazy"><img src="img/city/forge_2.webp" alt="" loading="lazy"><img src="img/city/forge_3.webp" alt="" loading="lazy"><span>Forge</span></li><li class="shop"><img src="img/city/shop_0.webp" alt="" loading="lazy"><img src="img/city/shop_1.webp" alt="" loading="lazy"><img src="img/city/shop_2.webp" alt="" loading="lazy"><img src="img/city/shop_3.webp" alt="" loading="lazy"><span>Black Market</span></li></ul>
 </div>
 </section>
 
-<section class="march pin" style="--long:8.5">
-<div class="stage">
-<div class="realm village"><img class="sky" src="img/realms/village_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="img/realms/village_near.webp" alt="" loading="lazy"></div>
-<div class="realm monastery"><img class="sky" src="img/realms/monastery_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="img/realms/monastery_near.webp" alt="" loading="lazy"></div>
-<div class="realm fortress"><img class="sky" src="img/realms/fortress_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="img/realms/fortress_near.webp" alt="" loading="lazy"></div>
-<div class="realm ashfields"><img class="sky" src="img/realms/ashfields_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="img/realms/ashfields_near.webp" alt="" loading="lazy"></div>
-<div class="realm swamp"><img class="sky" src="img/realms/swamp_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="img/realms/swamp_near.webp" alt="" loading="lazy"></div>
-<div class="realm stilts"><img class="sky" src="img/realms/stilts_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="img/realms/stilts_near.webp" alt="" loading="lazy"></div>
-<canvas class="weather" aria-hidden="true"></canvas>
-<canvas class="field" aria-hidden="true"></canvas>
-<div class="wall"></div>
+<section class="city">
+<div class="wrap"><h2>Your city starts as rubble</h2><p class="lead">Bring gravestone back from the battles and raise it again, stone by stone.</p></div>
+<ul class="plots"><li class="tower"><img src="img/city/tower_0.webp" alt="" loading="lazy"><img src="img/city/tower_1.webp" alt="" loading="lazy"><img src="img/city/tower_2.webp" alt="" loading="lazy"><img src="img/city/tower_3.webp" alt="" loading="lazy"><span>Tower</span></li><li class="crypt"><img src="img/city/crypt_0.webp" alt="" loading="lazy"><img src="img/city/crypt_1.webp" alt="" loading="lazy"><img src="img/city/crypt_2.webp" alt="" loading="lazy"><img src="img/city/crypt_3.webp" alt="" loading="lazy"><span>Crypt</span></li><li class="forge"><img src="img/city/forge_0.webp" alt="" loading="lazy"><img src="img/city/forge_1.webp" alt="" loading="lazy"><img src="img/city/forge_2.webp" alt="" loading="lazy"><img src="img/city/forge_3.webp" alt="" loading="lazy"><span>Forge</span></li><li class="shop"><img src="img/city/shop_0.webp" alt="" loading="lazy"><img src="img/city/shop_1.webp" alt="" loading="lazy"><img src="img/city/shop_2.webp" alt="" loading="lazy"><img src="img/city/shop_3.webp" alt="" loading="lazy"><span>Black Market</span></li></ul>
+</section>
+
+<section class="march wrap">
 <h2>Then you march</h2>
-<ol class="places"><li><h3>Village of the Living</h3><p>They have pitchforks, and a bell to ring for help.</p></li><li><h3>Monastery of Light</h3><p>The priests heal the wounded. Strike them first.</p></li><li><h3>Inquisition Fortress</h3><p>Crossbows on every wall, and bombs behind them.</p></li><li><h3>Ashfields</h3><p>Here they burn the fallen before you can raise them.</p></li><li><h3>Drowned Marshes</h3><p>The drowned get up again. Raise them before they do.</p></li><li><h3>Stilt Town</h3><p>When the bell rings in the fog, more of them come.</p></li><li><h3>The road goes on</h3><p>What stands beyond the fog, you will have to see for yourself.</p></li></ol>
-<div class="road" aria-hidden="true"><i></i></div>
-</div>
+<ol><li><img src="img/realms/village.webp" width="720" height="450" alt="" loading="lazy"><h3>Village of the Living</h3><p>They have pitchforks, and a bell to ring for help.</p></li><li><img src="img/realms/monastery.webp" width="720" height="450" alt="" loading="lazy"><h3>Monastery of Light</h3><p>The priests heal the wounded. Strike them first.</p></li><li><img src="img/realms/fortress.webp" width="720" height="450" alt="" loading="lazy"><h3>Inquisition Fortress</h3><p>Crossbows on every wall, and bombs behind them.</p></li><li><img src="img/realms/ashfields.webp" width="720" height="450" alt="" loading="lazy"><h3>Ashfields</h3><p>Here they burn the fallen before you can raise them.</p></li><li><img src="img/realms/swamp.webp" width="720" height="450" alt="" loading="lazy"><h3>Drowned Marshes</h3><p>The drowned get up again. Raise them before they do.</p></li><li><img src="img/realms/stilts.webp" width="720" height="450" alt="" loading="lazy"><h3>Stilt Town</h3><p>When the bell rings in the fog, more of them come.</p></li></ol>
+<p class="lead">What stands beyond the fog, you will have to see for yourself.</p>
 </section>
 
 <section class="keepers">
-<img class="board" src="img/keepers/board.webp" width="900" height="920" alt="" loading="lazy">
-<div class="wrap"><h2>Five seals, five keepers</h2><p>None of them will open the way to you. Touch a seal and see.</p></div>
+<div class="wrap"><h2>Five seals, five keepers</h2><p class="lead">None of them will open the way to you. Touch a seal and see.</p></div>
 <ul><li class="light"><button type="button"><span class="figure luminous"></span><img src="img/keepers/seal_light.webp" width="250" height="256" alt="" loading="lazy"><b>Lady Radiant</b><i>Seal of Light</i></button></li><li class="ash"><button type="button"><span class="figure judge"></span><img src="img/keepers/seal_ash.webp" width="250" height="256" alt="" loading="lazy"><b>Judge of Ashes</b><i>Seal of Ash</i></button></li><li class="water"><button type="button"><span class="figure drowned_lady"></span><img src="img/keepers/seal_water.webp" width="250" height="256" alt="" loading="lazy"><b>Drowned Lady</b><i>Seal of Water</i></button></li><li class="stone"><button type="button"><span class="figure stone_king"></span><img src="img/keepers/seal_stone.webp" width="250" height="256" alt="" loading="lazy"><b>Stone King</b><i>Seal of Stone</i></button></li><li class="frost"><button type="button"><span class="figure frost_queen"></span><img src="img/keepers/seal_frost.webp" width="250" height="256" alt="" loading="lazy"><b>Frost Queen</b><i>Seal of Frost</i></button></li></ul>
 </section>
 
 <section class="below">
-<div class="soil"></div>
-<div class="dark">
 <div class="eyes" aria-hidden="true"></div>
-<h2>There is something under the city</h2><p>We will not tell you what.</p>
-<canvas class="field" aria-hidden="true"></canvas>
-<div class="end"><p class="came"><b>0</b> of the dead followed you down here.</p><p class="store">Coming soon to Google Play</p><a class="watch" href="https://www.youtube.com/@BoneLegion">Watch the battles on YouTube</a></div>
-</div>
+<h2>There is something under the city</h2><p class="lead">We will not tell you what.</p>
+<p class="store">Coming soon to Google Play</p><a class="watch" href="https://www.youtube.com/@BoneLegion">Watch the battles on YouTube</a>
 </section>
 </main>
 <footer><div class="wrap"><a href="mailto:support@bonelegion.com">support@bonelegion.com</a><a href="privacy/">Privacy Policy</a></div></footer>

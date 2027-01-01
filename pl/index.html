@@ -17,72 +17,47 @@
 <header class="gate">
 <div class="layer sky"><picture><source media="(min-aspect-ratio:1/1)" srcset="../img/night.webp"><img src="../img/sky.webp" width="1024" height="1536" alt=""></picture></div>
 <div class="layer far"><img src="../img/far.webp" width="1536" height="862" alt=""></div>
-<div class="fog a"></div>
 <div class="layer near"><img src="../img/near.webp" width="1536" height="911" alt=""></div>
 <div class="layer ground"><img src="../img/ground.webp" width="1024" height="605" alt=""></div>
-<div class="fog b"></div>
-<canvas class="field" aria-hidden="true"></canvas>
+<canvas aria-hidden="true"></canvas>
 <div class="title"><h1><img src="../img/logo.webp" width="760" height="560" alt="Bone Legion"></h1><p class="call"><span>Żywi cię spalili.</span> <span>Umarli pójdą za tobą.</span></p><p class="soon">Mroczne RPG fantasy na Androida. Wkrótce w Google Play.</p></div>
-<button class="raise" type="button"><img src="../img/circle.webp" width="512" height="506" alt=""><span class="ask">Dotknij ziemi</span><span class="tally" aria-live="polite" hidden>Twój legion: <b>0</b></span></button>
+<button class="raise" type="button"><img src="../img/circle.webp" width="512" height="506" alt=""><span class="ask" data-full="Legion w komplecie">Dotknij ziemi</span><span class="tally" aria-live="polite" hidden>Twój legion: <b>0</b></span></button>
 </header>
 
 <main>
-<section class="tomb pin" style="--long:4">
-<div class="stage">
-<img class="scene" src="../img/tomb_1.webp" width="1440" height="894" alt="Kamienny sarkofag z odsuniętą płytą, w krypcie oświetlonej księżycem." loading="lazy"><img class="scene" src="../img/tomb_2.webp" width="1440" height="894" alt="" loading="lazy"><img class="scene" src="../img/tomb_3.webp" width="1440" height="894" alt="" loading="lazy">
-<div class="candle"></div>
-<div class="lines"><p>Budzisz się na zimnym kamieniu. Pachnie starym popiołem.</p><p>Nie pamiętasz niczego oprócz własnego imienia.</p><p class="voice">„Wstań. Trzysta lat temu żywi spalili cię na stosie. Zerwij pięć pieczęci, a umarli odpoczną.”</p></div>
-</div>
+<section class="tomb wrap">
+<img src="../img/tomb.webp" width="960" height="596" alt="Kamienny sarkofag z odsuniętą płytą, w krypcie oświetlonej księżycem." loading="lazy">
+<div><p>Budzisz się na zimnym kamieniu. Pachnie starym popiołem.</p><p>Nie pamiętasz niczego oprócz własnego imienia.</p><p class="voice">„Wstań. Trzysta lat temu żywi spalili cię na stosie. Zerwij pięć pieczęci, a umarli odpoczną.”</p></div>
 </section>
 
 <section class="battle">
 <div class="ahead"><img src="../img/legion.webp" width="1536" height="1024" alt="Nekromanta prowadzi szkielety, kościane ogary i upiory przez zorane pole w stronę wioski." loading="lazy"><h2 class="wrap">Walczą sami. Ty decydujesz, kto jeszcze wstanie.</h2></div>
-<div class="wrap">
-<div class="films">
+<div class="films wrap">
 <figure><video src="../film/army.mp4" poster="../film/army.webp" width="640" height="800" muted loop playsinline preload="none" aria-label="Szkielety, ghule i banshee wstają jedno po drugim i ruszają na tłum wieśniaków."></video><figcaption><h3>Od jednego szkieletu do armii</h3><p>Każdy, kto padnie, zostawia kości, a kośćmi płacisz za następnego sługę.</p></figcaption></figure>
 <figure><video src="../film/merge.mp4" poster="../film/merge.webp" width="640" height="800" muted loop playsinline preload="none" aria-label="Trzy szkielety łączą się w większy, a trzy większe w olbrzyma, który rozrzuca tłum."></video><figcaption><h3>Trzech w jednego</h3><p>Połącz trzech sług w wielkiego, a trzech wielkich w olbrzyma.</p></figcaption></figure>
-</div></div></section>
-
-<section class="city pin" style="--long:3.6">
-<div class="stage">
-<div class="night"><picture><source media="(min-aspect-ratio:1/1)" srcset="../img/night.webp"><img src="../img/sky.webp" width="1024" height="1536" alt="" loading="lazy"></picture></div>
-<div class="hill"><img src="../img/city/terrain.webp" width="1028" height="1394" alt="" loading="lazy"></div>
-<div class="wrap says"><h2>Twoje miasto zaczyna się od gruzów</h2><p>Przynoś z walk kamień grobowy i podnoś je z ruin, kamień po kamieniu.</p></div>
-<ul class="plots"><li class="tower"><img src="../img/city/tower_0.webp" alt="" loading="lazy"><img src="../img/city/tower_1.webp" alt="" loading="lazy"><img src="../img/city/tower_2.webp" alt="" loading="lazy"><img src="../img/city/tower_3.webp" alt="" loading="lazy"><span>Wieża</span></li><li class="crypt"><img src="../img/city/crypt_0.webp" alt="" loading="lazy"><img src="../img/city/crypt_1.webp" alt="" loading="lazy"><img src="../img/city/crypt_2.webp" alt="" loading="lazy"><img src="../img/city/crypt_3.webp" alt="" loading="lazy"><span>Krypta</span></li><li class="forge"><img src="../img/city/forge_0.webp" alt="" loading="lazy"><img src="../img/city/forge_1.webp" alt="" loading="lazy"><img src="../img/city/forge_2.webp" alt="" loading="lazy"><img src="../img/city/forge_3.webp" alt="" loading="lazy"><span>Kuźnia</span></li><li class="shop"><img src="../img/city/shop_0.webp" alt="" loading="lazy"><img src="../img/city/shop_1.webp" alt="" loading="lazy"><img src="../img/city/shop_2.webp" alt="" loading="lazy"><img src="../img/city/shop_3.webp" alt="" loading="lazy"><span>Czarny targ</span></li></ul>
 </div>
 </section>
 
-<section class="march pin" style="--long:8.5">
-<div class="stage">
-<div class="realm village"><img class="sky" src="../img/realms/village_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="../img/realms/village_near.webp" alt="" loading="lazy"></div>
-<div class="realm monastery"><img class="sky" src="../img/realms/monastery_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="../img/realms/monastery_near.webp" alt="" loading="lazy"></div>
-<div class="realm fortress"><img class="sky" src="../img/realms/fortress_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="../img/realms/fortress_near.webp" alt="" loading="lazy"></div>
-<div class="realm ashfields"><img class="sky" src="../img/realms/ashfields_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="../img/realms/ashfields_near.webp" alt="" loading="lazy"></div>
-<div class="realm swamp"><img class="sky" src="../img/realms/swamp_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="../img/realms/swamp_near.webp" alt="" loading="lazy"></div>
-<div class="realm stilts"><img class="sky" src="../img/realms/stilts_sky.webp" width="1536" height="1024" alt="" loading="lazy"><img class="near" src="../img/realms/stilts_near.webp" alt="" loading="lazy"></div>
-<canvas class="weather" aria-hidden="true"></canvas>
-<canvas class="field" aria-hidden="true"></canvas>
-<div class="wall"></div>
+<section class="city">
+<div class="wrap"><h2>Twoje miasto zaczyna się od gruzów</h2><p class="lead">Przynoś z walk kamień grobowy i podnoś je z ruin, kamień po kamieniu.</p></div>
+<ul class="plots"><li class="tower"><img src="../img/city/tower_0.webp" alt="" loading="lazy"><img src="../img/city/tower_1.webp" alt="" loading="lazy"><img src="../img/city/tower_2.webp" alt="" loading="lazy"><img src="../img/city/tower_3.webp" alt="" loading="lazy"><span>Wieża</span></li><li class="crypt"><img src="../img/city/crypt_0.webp" alt="" loading="lazy"><img src="../img/city/crypt_1.webp" alt="" loading="lazy"><img src="../img/city/crypt_2.webp" alt="" loading="lazy"><img src="../img/city/crypt_3.webp" alt="" loading="lazy"><span>Krypta</span></li><li class="forge"><img src="../img/city/forge_0.webp" alt="" loading="lazy"><img src="../img/city/forge_1.webp" alt="" loading="lazy"><img src="../img/city/forge_2.webp" alt="" loading="lazy"><img src="../img/city/forge_3.webp" alt="" loading="lazy"><span>Kuźnia</span></li><li class="shop"><img src="../img/city/shop_0.webp" alt="" loading="lazy"><img src="../img/city/shop_1.webp" alt="" loading="lazy"><img src="../img/city/shop_2.webp" alt="" loading="lazy"><img src="../img/city/shop_3.webp" alt="" loading="lazy"><span>Czarny targ</span></li></ul>
+</section>
+
+<section class="march wrap">
 <h2>Potem ruszasz w drogę</h2>
-<ol class="places"><li><h3>Wioska Żywych</h3><p>Mają widły i dzwon, którym wzywają pomocy.</p></li><li><h3>Klasztor Światła</h3><p>Kapłani leczą rannych. Uderz w nich najpierw.</p></li><li><h3>Twierdza Inkwizycji</h3><p>Kusznicy na każdym murze, a za nimi bomby.</p></li><li><h3>Popielisko</h3><p>Tu palą poległych, zanim zdążysz ich podnieść.</p></li><li><h3>Bagna Topielców</h3><p>Topielcy wstają sami. Podnieś ich wcześniej.</p></li><li><h3>Miasto na Palach</h3><p>Gdy we mgle bije dzwon, przybywa ich więcej.</p></li><li><h3>Droga prowadzi dalej</h3><p>Co stoi za mgłą, musisz zobaczyć na własne oczy.</p></li></ol>
-<div class="road" aria-hidden="true"><i></i></div>
-</div>
+<ol><li><img src="../img/realms/village.webp" width="720" height="450" alt="" loading="lazy"><h3>Wioska Żywych</h3><p>Mają widły i dzwon, którym wzywają pomocy.</p></li><li><img src="../img/realms/monastery.webp" width="720" height="450" alt="" loading="lazy"><h3>Klasztor Światła</h3><p>Kapłani leczą rannych. Uderz w nich najpierw.</p></li><li><img src="../img/realms/fortress.webp" width="720" height="450" alt="" loading="lazy"><h3>Twierdza Inkwizycji</h3><p>Kusznicy na każdym murze, a za nimi bomby.</p></li><li><img src="../img/realms/ashfields.webp" width="720" height="450" alt="" loading="lazy"><h3>Popielisko</h3><p>Tu palą poległych, zanim zdążysz ich podnieść.</p></li><li><img src="../img/realms/swamp.webp" width="720" height="450" alt="" loading="lazy"><h3>Bagna Topielców</h3><p>Topielcy wstają sami. Podnieś ich wcześniej.</p></li><li><img src="../img/realms/stilts.webp" width="720" height="450" alt="" loading="lazy"><h3>Miasto na Palach</h3><p>Gdy we mgle bije dzwon, przybywa ich więcej.</p></li></ol>
+<p class="lead">Co stoi za mgłą, musisz zobaczyć na własne oczy.</p>
 </section>
 
 <section class="keepers">
-<img class="board" src="../img/keepers/board.webp" width="900" height="920" alt="" loading="lazy">
-<div class="wrap"><h2>Pięć pieczęci, pięcioro strażników</h2><p>Nikt z nich nie ustąpi ci z drogi. Dotknij pieczęci i zobacz.</p></div>
+<div class="wrap"><h2>Pięć pieczęci, pięcioro strażników</h2><p class="lead">Nikt z nich nie ustąpi ci z drogi. Dotknij pieczęci i zobacz.</p></div>
 <ul><li class="light"><button type="button"><span class="figure luminous"></span><img src="../img/keepers/seal_light.webp" width="250" height="256" alt="" loading="lazy"><b>Świetlista</b><i>Pieczęć Światła</i></button></li><li class="ash"><button type="button"><span class="figure judge"></span><img src="../img/keepers/seal_ash.webp" width="250" height="256" alt="" loading="lazy"><b>Sędzia Popiołów</b><i>Pieczęć Popiołu</i></button></li><li class="water"><button type="button"><span class="figure drowned_lady"></span><img src="../img/keepers/seal_water.webp" width="250" height="256" alt="" loading="lazy"><b>Topielica</b><i>Pieczęć Wody</i></button></li><li class="stone"><button type="button"><span class="figure stone_king"></span><img src="../img/keepers/seal_stone.webp" width="250" height="256" alt="" loading="lazy"><b>Kamienny Król</b><i>Pieczęć Kamienia</i></button></li><li class="frost"><button type="button"><span class="figure frost_queen"></span><img src="../img/keepers/seal_frost.webp" width="250" height="256" alt="" loading="lazy"><b>Królowa Szronu</b><i>Pieczęć Szronu</i></button></li></ul>
 </section>
 
 <section class="below">
-<div class="soil"></div>
-<div class="dark">
 <div class="eyes" aria-hidden="true"></div>
-<h2>Pod miastem coś jest</h2><p>Nie powiemy ci, co.</p>
-<canvas class="field" aria-hidden="true"></canvas>
-<div class="end"><p class="came">Umarli, którzy zeszli tu za tobą: <b>0</b></p><p class="store">Wkrótce w Google Play</p><a class="watch" href="https://www.youtube.com/@BoneLegion">Zobacz walki na YouTube</a></div>
-</div>
+<h2>Pod miastem coś jest</h2><p class="lead">Nie powiemy ci, co.</p>
+<p class="store">Wkrótce w Google Play</p><a class="watch" href="https://www.youtube.com/@BoneLegion">Zobacz walki na YouTube</a>
 </section>
 </main>
 <footer><div class="wrap"><a href="mailto:support@bonelegion.com">support@bonelegion.com</a><a href="../privacy/#pl">Polityka prywatności</a></div></footer>

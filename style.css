@@ -22,6 +22,19 @@ canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .ear svg{width:1.35rem;fill:currentColor;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}.ear svg path+path{fill:none}
 .ear[aria-pressed=false] .waves,.ear[aria-pressed=true] .off{display:none}.ear[aria-pressed=true]{color:var(--grave)}
 
+/* ---- the channels: small signs in the corner and at the end, large plates under the films ---- */
+.signs{display:flex;gap:.45rem}
+.signs a{display:grid;place-items:center;width:2.35rem;height:2.35rem;padding:0;border-radius:50%;background:#1a1230e0;box-shadow:inset 0 0 0 1px #b996ff80,0 0 .9rem #0b0912;color:var(--bone)}
+.signs svg{width:1.1rem;height:1.1rem;fill:currentColor}
+.signs a:hover{background:#4a2b92;color:#fff}
+.gate~main>.channels{background:#120e1b;padding-top:0;text-align:center}
+.channels .lead{margin-inline:auto}
+.channels ul{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+.channels li a{display:grid;justify-items:center;gap:.15rem;padding:1.7rem 1rem 1.4rem;border-radius:4px;background:linear-gradient(#35206a,#1e1440);box-shadow:inset 0 0 0 1px #b996ff66;color:var(--bone);text-decoration:none}
+.channels li svg{width:2.9rem;height:2.9rem;margin-bottom:.7rem;fill:var(--bone)}
+.channels li b{font:600 1.25rem Cinzel,serif}.channels li span{color:#cbc2d8}
+.channels li a:hover{background:linear-gradient(#5433a4,#2f1e63)}.channels li a:hover svg{fill:#fff}
+
 /* ---- the graveyard: the only place that moves all the time ---- */
 .gate{position:relative;height:94svh;min-height:36rem;overflow:hidden;isolation:isolate;cursor:crosshair}
 .layer{position:absolute;inset:0}
@@ -86,11 +99,13 @@ canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .below{background:#050409;text-align:center;padding-inline:1.25rem;display:grid;justify-items:center}
 .eyes{width:min(30rem,80vw);aspect-ratio:346/121;margin-bottom:1.8rem;background:100% 0/800% 100% no-repeat}.below.come .eyes{background-image:url(img/eyes.webp)}
 .store{margin-top:2.6rem;font:600 clamp(1.5rem,4vw,2.4rem)/1.15 Cinzel,serif;color:var(--gold)}
-.watch{margin-top:1.2rem;padding:.75rem 1.6rem;border:1px solid var(--soul);border-radius:3px;background:#1a1230;color:var(--bone);text-decoration:none}.watch:hover{background:#3b2370}
+.below .signs{margin-top:1.6rem}
 footer{border-top:1px solid #1d1728;background:#050409;padding-block:1.8rem 2.6rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between}
 
+@media(min-width:46.01rem) and (max-width:78rem){.ear span{display:none}.corner{gap:.7rem}.title .soon{max-width:11rem}}
 @media(max-width:46rem){
+.corner{left:1.25rem;justify-content:space-between;gap:.5rem}.ear span{display:none}.channels ul{grid-template-columns:1fr 1fr;gap:.8rem}.channels li a{padding:1.3rem .5rem 1.1rem}
 .gate .far img{width:64rem;bottom:27%}.gate .near img{width:56rem;bottom:16%}.gate .ground img{width:max(160vw,40rem);bottom:0}
 .title{padding-top:max(3.6rem,7svh)}.title .soon{max-width:19rem}.title h1 img{width:min(74vw,36svh)}.raise img{width:12.5rem;margin-bottom:-3.7rem}
 .tomb{grid-template-columns:1fr}
